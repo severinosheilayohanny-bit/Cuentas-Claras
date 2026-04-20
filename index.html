@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuentas Claras | Gestión de Préstamos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cuentas Claras</h1>
+            <p>Sistema de Control de Préstamos Personales</p>
+        </header>
+
+        <section class="card">
+            <h2 class="section-title">Nuevo Préstamo</h2>
+            <form id="loan-form">
+                <div class="form-group">
+                    <input type="text" id="cliente" placeholder="Nombre del Cliente" required>
+                    <input type="number" id="monto" placeholder="Monto del Préstamo ($)" required>
+                    <button type="submit">Registrar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title">Préstamos Activos</h2>
+            <div class="table-wrapper">
+                <table id="loan-table">
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Original</th>
+                            <th>Saldo Pendiente</th>
+                            <th>Acciones de Abono</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card history-card">
+            <h2 class="section-title" style="color: #27ae60;">Historial de Saldados</h2>
+            <div class="table-wrapper">
+                <table id="history-table">
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Monto Total</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
